@@ -9,11 +9,11 @@
 <h1 align="center">Sachin Malhotra</h1>
 
 <p align="center">
-  <sub>Computer science · Systems · Software</sub>
+  <sub> curious </sub>
 </p>
 
 <p align="center">
-  <samp>I build infrastructure and tools, and spend a lot of time understanding how they work.</samp>
+  <samp> The bigger the problem, the more I wanna contribute. I like to build, I like to scrap as well. </samp>
 </p>
 
 <br />
