@@ -1,37 +1,39 @@
-<!-- A small, quiet space for the work. -->
+<!--
+  A quiet index of ongoing work.
+  Visual direction: monochrome, restrained, typographic.
+-->
 <p align="center">
-  <img src="assets/particle-field.svg" alt="A monochrome generative particle study" width="100%" />
+  <img src="assets/particle-field.svg" alt="Monochrome generative particle study" width="100%" />
 </p>
 
 <h1 align="center">Sachin Malhotra</h1>
+
 <p align="center">
-  <sub>Computer science undergraduate · Independent builder</sub>
+  <sub>Computer science · Systems · Software</sub>
 </p>
 
 <p align="center">
-  <samp>Systems, infrastructure, and tools for people who build.</samp>
+  <samp>I build infrastructure and tools, and spend a lot of time understanding how they work.</samp>
 </p>
 
 <br />
 
-### Now
+### In progress
 
-Building and exploring software systems, with a current focus on cloud-native infrastructure, distributed systems, and developer experience.
+**[Welkin](https://github.com/thesachinmalhotra/welkin)**  
+Composable cloud-native infrastructure. Focused on upstream convergence, reproducibility, and operational clarity.
 
-### Selected work
+**[Porcelain](https://github.com/thesachinmalhotra/porcelain)**  
+A developer experience for Redpanda Connect: making real workflows easier to build, inspect, and validate.
 
-| Project | Notes |
-|:--|:--|
-| [Welkin](https://github.com/thesachinmalhotra/welkin) | Composable cloud-native infrastructure. |
-| [Porcelain](https://github.com/thesachinmalhotra/porcelain) | A developer experience and operating layer for Redpanda Connect. |
-| [Inception](https://github.com/thesachinmalhotra/Inception) | A learning journey from the foundations to data structures and algorithms. |
+<br />
 
-### Interests
+### Drawn to
 
-Distributed systems · Cloud-native computing · Developer tooling · Machine learning
+Distributed systems / event-driven architecture / cloud-native infrastructure / developer tooling / machine learning
 
 <br />
 
 <p align="center">
-  <sub>Built with curiosity. Kept deliberately simple.</sub>
+  <sub>Less ceremony. More understanding. Better systems.</sub>
 </p>
